@@ -12,7 +12,10 @@ There is an open-sourced Java EE project which was created as a part of the subj
 1. [ Versioning ](#)
 
 ## Build application
-
+The first step is to clone git project:
+```
+mvn clean install
+```
 Run 
 `mvn clean install`
 
