@@ -17,7 +17,7 @@ The first step is to clone the git repository:
 git clone https://github.com/MakroCZ/PA165-Project.git
 ```
 
-Then building Java EE project with Maven:
+Then build Java EE project with Maven:
 
 ```
 mvn clean install
