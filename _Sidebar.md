@@ -1,2 +1,2 @@
-Home
+[ Project Description ] (#music-manager-application)
 
