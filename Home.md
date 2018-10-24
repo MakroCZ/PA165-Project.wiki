@@ -5,13 +5,14 @@ There is an open-sourced Java EE project which was created as a part of the subj
 
 ## Table of wiki contexts
 1. [ Homepage ](https://github.com/MakroCZ/PA165-Project/wiki)
-1. [ Project structure ](#)
-1. [ Installation ](#)
-1. [ Usage ](#)
-1. [ Built with ](#)
-1. [ Versioning ](#)
+1. [ Project description ](https://github.com/MakroCZ/PA165-Project/wiki/Project-description)
+1. [ Installation guide ](https://github.com/MakroCZ/PA165-Project/wiki/Installation-guide)
+1. [ Application usage ](https://github.com/MakroCZ/PA165-Project/wiki/Application-usage)
+1. [ External tools ](https://github.com/MakroCZ/PA165-Project/wiki/External-tools)
+1. [ Authors ](https://github.com/MakroCZ/PA165-Project/wiki#authors)
+1. [ License ](https://github.com/MakroCZ/PA165-Project/wiki#license)
 
-## Build application
+## Quick starting
 The first step is to clone the git repository:
 ```
 git clone https://github.com/MakroCZ/PA165-Project.git
