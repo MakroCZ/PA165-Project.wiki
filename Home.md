@@ -22,7 +22,6 @@ Then build Java EE project with Maven:
 
 ```
 mvn clean install
-
 ```
 
 
