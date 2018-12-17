@@ -24,6 +24,21 @@ Then build Java EE project with Maven:
 mvn clean install
 ```
 
+Then open server's directory:
+
+```
+cd MusicManager-MVC/
+```
+
+Finally run the server using command:
+
+```
+mvn
+```
+
+
+
+
 
 ## Authors
 
