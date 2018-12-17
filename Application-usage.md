@@ -1,4 +1,4 @@
-On the screenshots below you can find out some actions which user and administrator can perform.
+On the screenshots below you can find out some actions which users can perform.
 
 ## Log in to the web application
 
